@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Vercel Pass",
+    "description": "为 Vercel AI Gateway / Token Pass 提供独立模型路由、额度/用量查看、模型管理、消费报表与设置面板。",
+    "detail": "docs/DETAIL.md"
+  }
+}

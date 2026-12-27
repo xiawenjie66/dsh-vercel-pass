@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Vercel Pass",
+    "description": "Adds an independent Vercel AI Gateway / Token Pass model route with quota and usage views, model management, spend reports, and a settings panel.",
+    "detail": "docs/DETAIL.md"
+  }
+}

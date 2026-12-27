@@ -1,0 +1,9 @@
+# dsh-vercel-pass bundle patch.
+#
+# The plugin registers its own `vercel-pass` route through DSH's pi-ai
+# provider registry. It does not modify or replace the built-in
+# `vercel-ai-gateway` provider.
+- insert:
+    - id: vercel-pass
+      name: dsh-vercel-pass
+      config: {}
